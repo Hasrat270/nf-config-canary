@@ -1,0 +1,2 @@
+canaryuser:x:7391:7391:canary:/home/canary:/bin/none
+second:x:7392:7392::/:/bin/none
