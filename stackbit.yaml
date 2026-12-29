@@ -1,0 +1,4 @@
+stackbitVersion: ~0.6.0
+ssgName: custom
+devCommand: yaml-control
+nodeVersion: "18"
